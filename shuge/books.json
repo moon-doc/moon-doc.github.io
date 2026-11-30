@@ -4,8 +4,8 @@
  "source_label": "书格",
  "homepage": "https://www.shuge.org",
  "note": "书目元数据索引，非全文；图片与书籍文件仍在书格官网，版权遵循各书页声明的许可协议",
- "generated_at": "2026-11-23T00:34:47Z",
- "count": 767,
+ "generated_at": "2026-11-30T01:46:47Z",
+ "count": 769,
  "books": [
   {
    "id": "afong_bei_jing_she_ying_ji",
@@ -1759,7 +1759,7 @@
    "id": "chuan_xi_lu",
    "title": "传习录",
    "url": "https://www.shuge.org/view/chuan_xi_lu/",
-   "lastmod": "2020-01-29T18:03:35+00:00",
+   "lastmod": "2026-11-24T18:53:18+00:00",
    "cover": "https://www.shuge.org/wp-content/uploads/2020/01/chuan_xi_lu15.jpg",
    "summary": "《传习录》为明代大儒王守仁（王阳明）的哲学著作，由其门人徐爱、薛侃和钱德洪等收录编辑而成。 “传习” 一词出自《论语·学而》“传不习乎？” 。全书分为上下卷，其内容为王阳明与友人及学生讨论学术问题的记录。此内含明嘉靖时期王畿重刻本、衡湘书院刊本两种。",
    "categories": [
@@ -7474,6 +7474,30 @@
    ]
   },
   {
+   "id": "liao_zhai_zhi_yi",
+   "title": "聊斋志异",
+   "url": "https://www.shuge.org/view/liao_zhai_zhi_yi/",
+   "lastmod": "2026-11-25T15:46:13+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2026/11/liao_zhai_zhi_yi01.jpg",
+   "summary": "此《聊斋志异》是清代蒲松龄所著的短篇小说集。全书共十六卷，内含狐仙鬼妖题材短篇故事四百余篇（如考城隍、画皮、聂小倩、陆判、鲁公女、劳山道士、黄九郎、促织、细柳、胭脂、辛十四娘、贾奉雉、偷桃、花神等）。此为天津图书馆藏清乾隆三十一年青柯亭刊本。",
+   "categories": [
+    "子部",
+    "清代",
+    "语言文学类"
+   ],
+   "tags": [],
+   "file_name": "聊斋志异. 十六卷. 清. 蒲松龄. 撰. 王士正. 评. 清乾隆三十一年青柯亭刊本",
+   "archive_path": "书格文件\\PDF\\戏曲小说\\聊斋志异",
+   "format": "PDF 高清+ PDF 文件包含分卷书签",
+   "size": "1.7G",
+   "size_bw": "111M",
+   "source_library": "天津图书馆 藏",
+   "license": "未知。商业出版或需馆藏机构授权",
+   "downloads": [
+    "https://s.shuge.org/lzzyqkt"
+   ]
+  },
+  {
    "id": "liao_zhai_zhi_yi_xin_ping",
    "title": "聊斋志异新评",
    "url": "https://www.shuge.org/view/liao_zhai_zhi_yi_xin_ping/",
@@ -10577,6 +10601,31 @@
    "license": "",
    "downloads": [
     "https://s.shuge.org/sltjxl"
+   ]
+  },
+  {
+   "id": "shang_qi_xuan_he_bian",
+   "title": "赏奇轩合编",
+   "url": "https://www.shuge.org/view/shang_qi_xuan_he_bian/",
+   "lastmod": "2026-11-27T11:41:59+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2026/11/shang_qi_xuan_he_bian01.jpg",
+   "summary": "此《赏奇轩合编》是由清初书肆 “赏奇轩” 汇编的一部艺术与谱录类版画合集。其内容辑录了《无双谱》《竹谱》《官子谱》《东坡遗意》四种图谱，在清乾隆时期常作《赏奇轩四种合编》。同文书局在此基础上增补了《兰谱》（合称《赏奇轩五种合编》）。此为清光绪十二年上海同文书局石印本。",
+   "categories": [
+    "子部",
+    "清代",
+    "绘画",
+    "艺术类"
+   ],
+   "tags": [],
+   "file_name": "赏奇轩合编（无双谱. 竹谱. 兰谱. 官子谱. 东坡遗意）清光绪十二年上海同文书局石印本",
+   "archive_path": "书格文件\\PDF\\绘画设计类",
+   "format": "PDF 高清 PDF 文件包含分册书签",
+   "size": "186M",
+   "size_bw": "9.24M",
+   "source_library": "韩国首尔大学奎章阁 藏",
+   "license": "未知。商业出版或需馆藏机构授权",
+   "downloads": [
+    "https://s.shuge.org/sqxhb"
    ]
   },
   {
