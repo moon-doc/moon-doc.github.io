@@ -4,8 +4,8 @@
  "source_label": "书格",
  "homepage": "https://www.shuge.org",
  "note": "书目元数据索引，非全文；图片与书籍文件仍在书格官网，版权遵循各书页声明的许可协议",
- "generated_at": "2026-11-30T01:46:47Z",
- "count": 769,
+ "generated_at": "2026-12-07T01:41:30Z",
+ "count": 770,
  "books": [
   {
    "id": "afong_bei_jing_she_ying_ji",
@@ -9752,6 +9752,30 @@
    "license": "商业或出版使用可能需要 申请授权",
    "downloads": [
     "https://s.shuge.org/qgsjfs"
+   ]
+  },
+  {
+   "id": "qing_lian_fang_qin_ya",
+   "title": "青莲舫琴雅",
+   "url": "https://www.shuge.org/view/qing_lian_fang_qin_ya/",
+   "lastmod": "2026-12-04T11:17:36+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2026/12/qing_lian_fang_qin_ya00.jpg",
+   "summary": "此《青莲舫琴雅》由明代林有麟编著，因成于作者游西泖时的青莲舫舟中，故名。全书不录琴曲减字谱，分作四卷，卷一述制琴之法，绘历代五十一种琴式；卷二辑历代名家抚琴轶事；卷三录琴德、材木、名曲及隋至明斫琴名手；卷四汇咏琴诗词赋赞。此为明万历时期刊本。",
+   "categories": [
+    "子部",
+    "明代",
+    "艺术类"
+   ],
+   "tags": [],
+   "file_name": "青莲舫琴雅. 四卷. 明. 林有麟. 辑. 明万历时期刊本",
+   "archive_path": "书格文件\\PDF\\琴棋. 茶道. 花道. 香道",
+   "format": "PDF 高清+ PDF 文件包含分卷书签",
+   "size": "744M",
+   "size_bw": "53.6M",
+   "source_library": "云南大学图书馆 藏（国家珍贵古籍名录号 08477）",
+   "license": "未知。商业出版或需馆藏机构授权",
+   "downloads": [
+    "https://s.shuge.org/qlfqy"
    ]
   },
   {
