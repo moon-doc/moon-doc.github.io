@@ -4,8 +4,8 @@
  "source_label": "书格",
  "homepage": "https://www.shuge.org",
  "note": "书目元数据索引，非全文；图片与书籍文件仍在书格官网，版权遵循各书页声明的许可协议",
- "generated_at": "2026-12-07T01:41:30Z",
- "count": 770,
+ "generated_at": "2026-12-14T08:52:24Z",
+ "count": 772,
  "books": [
   {
    "id": "afong_bei_jing_she_ying_ji",
@@ -683,6 +683,30 @@
    "downloads": [
     "https://s.shuge.org/bpjp",
     "https://www.shuge.org/meet/topic/108918/"
+   ]
+  },
+  {
+   "id": "ben_cao_pin_hui_jing_yao",
+   "title": "本草品汇精要（明彩绘本）",
+   "url": "https://www.shuge.org/view/ben_cao_pin_hui_jing_yao/",
+   "lastmod": "2026-12-09T17:49:22+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2026/12/ben_cao_pin_hui_jing_yao023.jpg",
+   "summary": "此《本草品汇精要》由明代刘文泰等人奉敕编绘，是明代唯一一部官修本草。全书共四十二卷，分玉石、草、木、人、兽、禽、虫鱼、果、米谷、菜十部，共收载药物一千八百多种。正文朱墨分书，配有一千三百多幅工笔重彩插图。此为中国国家图书馆藏明弘治时期彩绘钞本（存十一卷）。",
+   "categories": [
+    "子部",
+    "明代",
+    "艺术类"
+   ],
+   "tags": [],
+   "file_name": "本草品汇精要. 四十二卷（存十一卷）明. 刘文泰. 徐镇等撰. 明内府彩绘本",
+   "archive_path": "书格文件\\PDF\\医学类\\本草品汇精要",
+   "format": "PDF 高清+ PDF 文件包含分卷书签",
+   "size": "1.29G",
+   "size_bw": "95.4M",
+   "source_library": "中国国家图书馆 藏（国家珍贵古籍名录号 11729）",
+   "license": "未知。商业出版或需馆藏机构授权",
+   "downloads": [
+    "https://s.shuge.org/bcphjyc"
    ]
   },
   {
@@ -10534,8 +10558,8 @@
    "id": "shan_hai_jing",
    "title": "山海经",
    "url": "https://www.shuge.org/view/shan_hai_jing/",
-   "lastmod": "2024-06-23T20:30:15+00:00",
-   "cover": "https://www.shuge.org/wp-content/uploads/2024/06/shan_hai_jing23.jpg",
+   "lastmod": "2026-12-09T15:18:38+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2024/06/skbshj.jpg",
    "summary": "《山海经》是先秦时期的一部载有怪奇悠谬之说、荟萃珍奇博物的神话地理志。今传本十八卷（篇）分山经五篇，海经十三篇。其内容主要记录远古的山川海泽、方国物产等地理和博物方面，也包含远古神话、神祇异兽等内容。此内含宋淳熙七年池阳郡斋刊本、毛氏校跋明刊本两种。",
    "categories": [
     "中国史地",
@@ -10547,12 +10571,36 @@
    "file_name": "山海经. 十八卷. 晋. 郭璞注. 宋淳熙七年池阳郡斋刊本 山海经. 十八卷. 晋. 郭璞注. 毛扆校跋明刊本",
    "archive_path": "书格文件\\PDF\\山海经系列",
    "format": "PDF 高清+ PDF 文件包含分卷书签",
-   "size": "608M",
-   "size_bw": "23.1M",
+   "size": "335M",
+   "size_bw": "22M",
    "source_library": "中国国家图书馆 藏（索书号 08272）",
    "license": "未知。商业出版或需馆藏机构授权",
    "downloads": [
     "https://www.shuge.org/meet/topic/141495/"
+   ]
+  },
+  {
+   "id": "shan_shui_ba_zheng_tu_ce",
+   "title": "山水八帧图册",
+   "url": "https://www.shuge.org/view/shan_shui_ba_zheng_tu_ce/",
+   "lastmod": "2026-12-11T10:55:59+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2026/12/shan_shui_ba_zheng_tu_ce10.jpg",
+   "summary": "此《山水八帧图》册由清代画家方琮所绘。画册内容以四季山川景致为题，每季二帧共八开：桃源延客、江帆绿涨、云山过雨、松泉清听、溪馆生凉、绣岩锦树、岁寒吟兴、扁舟钓雪。画面营造出 “可居可游” 的理想山水意境。每幅均有清乾隆帝题诗。此册现藏于台北故宫博物院。",
+   "categories": [
+    "清代",
+    "绘画",
+    "艺术类"
+   ],
+   "tags": [],
+   "file_name": "山水八帧图册. 清. 方琮. 画. 纸本设色（25.7x67 厘米）",
+   "archive_path": "书格文件\\PDF\\绘画设计类",
+   "format": "PDF 高清 PDF 文件包含分页书签",
+   "size": "59M",
+   "size_bw": "",
+   "source_library": "台北故宫博物院 藏（故畫 003394）",
+   "license": "CC BY 4.0 *本归档文件相对原始文件有适当修改",
+   "downloads": [
+    "https://s.shuge.org/ssbztc"
    ]
   },
   {
@@ -13593,8 +13641,8 @@
    "id": "tian_gong_kai_wu",
    "title": "天工开物",
    "url": "https://www.shuge.org/view/tian_gong_kai_wu/",
-   "lastmod": "2026-05-03T10:58:02+00:00",
-   "cover": "https://www.shuge.org/wp-content/uploads/2026/05/tian_gong_kai_wu026.jpg",
+   "lastmod": "2026-12-10T10:39:11+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2026/05/tian_gong_kai_wu_gt23.jpg",
    "summary": "此《天工开物》由明代宋应星著。全书分上中下三卷，包含：乃粒、乃服、彰施、粹精、作咸、甘嗜、陶埏、冶铸、舟车、锤锻、燔石、膏液、杀青、五金、佳兵、丹青、麹蘖、珠玉共十八章。详细记载了明代中叶以前中国古代的各项生产技术。此为明崇祯十年涂绍煃刊本。",
    "categories": [
     "子部",
@@ -13605,10 +13653,10 @@
    "file_name": "天工开物. 上中下卷. 明. 宋应星著. 明崇祯十年涂绍煃刊本",
    "archive_path": "书格文件\\PDF\\科学及工艺\\天工开物",
    "format": "PDF 高清+ PDF 文件包含分卷书签",
-   "size": "578M",
-   "size_bw": "36.1M",
-   "source_library": "法国国家图书馆 藏",
-   "license": "CC BY 4.0 *本归档文件相对原始文件有适当修改",
+   "size": "463M",
+   "size_bw": "28.1M",
+   "source_library": "中国国家图书馆 藏（国家珍贵古籍名录号 04313） 法国国家图书馆 藏（",
+   "license": "未知。商业出版或需馆藏机构授权",
    "downloads": [
     "https://s.shuge.org/tgkwtb",
     "https://www.shuge.org/meet/topic/20109/"
