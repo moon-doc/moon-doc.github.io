@@ -4,8 +4,8 @@
  "source_label": "书格",
  "homepage": "https://www.shuge.org",
  "note": "书目元数据索引，非全文；图片与书籍文件仍在书格官网，版权遵循各书页声明的许可协议",
- "generated_at": "2026-12-20T23:00:43Z",
- "count": 772,
+ "generated_at": "2026-12-27T23:27:09Z",
+ "count": 774,
  "books": [
   {
    "id": "afong_bei_jing_she_ying_ji",
@@ -14785,6 +14785,31 @@
    ]
   },
   {
+   "id": "wu_youru_hua_bao",
+   "title": "吴友如画宝",
+   "url": "https://www.shuge.org/view/wu_youru_hua_bao/",
+   "lastmod": "2026-12-21T13:18:10+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2026/12/wu_youru_hua_bao22.jpg",
+   "summary": "此《吴友如画宝》由晚清吴嘉猷（字友如）绘。全套汇编作者所绘风俗时事及人物画作约一千二百幅，分古今人物图、古今百美图、海上百艳图、中外百兽图、中外百鸟图、海国丛谈图、山海志奇图、古今谈丛图、风俗志图说、古今名胜图、花卉图等十二集。此为清宣统元年上海璧园会社石印刊本。",
+   "categories": [
+    "子部",
+    "清代",
+    "绘画",
+    "艺术类"
+   ],
+   "tags": [],
+   "file_name": "吴友如画宝. 十二集. 清. 吴嘉猷绘. 清宣统元年上海璧园会社石印刊本",
+   "archive_path": "书格文件\\PDF\\绘画设计类",
+   "format": "PDF 高清+ PDF 文件包含分册书签",
+   "size": "1.86G",
+   "size_bw": "201M",
+   "source_library": "中国国家图书馆 藏",
+   "license": "未知。商业出版或需馆藏机构授权",
+   "downloads": [
+    "https://s.shuge.org/wyrhb"
+   ]
+  },
+  {
    "id": "xi_hu_shi_jing_tu_juan",
    "title": "西湖十景图卷",
    "url": "https://www.shuge.org/view/xi_hu_shi_jing_tu_juan/",
@@ -15263,6 +15288,31 @@
    "license": "",
    "downloads": [
     "https://s.shuge.org/hkgxc"
+   ]
+  },
+  {
+   "id": "xiao_tang_ji_gu_lu",
+   "title": "啸堂集古录",
+   "url": "https://www.shuge.org/view/xiao_tang_ji_gu_lu/",
+   "lastmod": "2026-12-23T08:01:41+00:00",
+   "cover": "https://www.shuge.org/wp-content/uploads/2026/12/xiao_tang_ji_gu_lu01.jpg",
+   "summary": "此《啸堂集古录》由宋代王俅编撰。全书分上下两卷，主要摹录商周、秦汉以来的青铜器（鼎、尊、彝、卣、壶、爵、斚、觚、巵、觯、角、敦、簠、簋、甗等）及印、镜铭文三百四十五器，并对铭文加以释读。著录器物上为铭文摹本，下为释文。此为中国国家图书馆藏南宋时期刊本。",
+   "categories": [
+    "书法",
+    "子部",
+    "宋辽金",
+    "艺术类"
+   ],
+   "tags": [],
+   "file_name": "啸堂集古录. 二卷. 宋. 王俅撰. 南宋时期刊本",
+   "archive_path": "书格文件\\PDF\\金石书法",
+   "format": "PDF 高清+ PDF 文件包含分卷书签",
+   "size": "295M",
+   "size_bw": "9.52M",
+   "source_library": "中国国家图书馆 藏（国家珍贵古籍名录号 00571）",
+   "license": "未知。商业出版或需馆藏机构授权",
+   "downloads": [
+    "https://s.shuge.org/xtjgl"
    ]
   },
   {
@@ -16754,7 +16804,7 @@
    "id": "yong_le_da_dian",
    "title": "永乐大典",
    "url": "https://www.shuge.org/view/yong_le_da_dian/",
-   "lastmod": "2026-03-05T09:14:12+00:00",
+   "lastmod": "2026-12-18T19:47:52+00:00",
    "cover": "https://www.shuge.org/wp-content/uploads/2020/05/yldd01.jpg",
    "summary": "《永乐大典》是明永乐年间编纂的一部集中国古代典籍于大成的类书。全书目录六十卷，正文二万二千八百七十七卷，装成一万一千零九十五册，收录先秦至明初的典籍七八千种。《永乐大典》屡遭浩劫，正本不知去向，副本今仅存四百多册八百余卷，散藏于九个国家和地区的三十多个公私收藏机构。",
    "categories": [
